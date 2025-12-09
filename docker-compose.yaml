@@ -21,7 +21,7 @@ services:
   indexer:
     container_name: ncm-indexer
     build:
-      context: ./etl-ncm-elasticsearch
+      context: ./indexer
     command: python index_ncm_from_file.py
     environment:
       - ES_URL=http://elasticsearch:9200
